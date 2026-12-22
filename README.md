@@ -21,10 +21,11 @@ In plain English: the organisers have said slips between layers are one of the m
 
 # SwitchBench-natural leaderboard (PHercParis4)
 
-Generated 2026-09-27T20:01:11Z with switchbench_kit 1.0.0. Corpus sha256 `e244a9074017924f...`; matching 1.0 mm; per-patch cap 3; false alarms deduplicated at 0.5 mm.
+Generated 2026-12-22T13:43:13Z with switchbench_kit 1.0.0. Corpus sha256 `e244a9074017924f...`; matching 1.0 mm; per-patch cap 3; false alarms deduplicated at 0.5 mm.
 
 | Detector | Mode | Recall | 95% CI (Wilson) | False alarms / 100 mm | FA 95% CI (bootstrap) | Patches with a verdict | Scope | Recall: abrupt | Recall: gradual | Tool @ commit |
 |---|---|---|---|---|---|---|---|---|---|---|
+| OneSheet [tuned: cutoff 19 chosen after aggregate scores] | tuned | 36% (76/213) | [30%, 42%] | 0.35 | [0.15, 0.64] | 237/237 | Full | 66% (59/89) | 14% (17/122) | onesheet@v0.11.0 |
 | tifxyz-doctor (any cue) | default | 12% (25/213) | [8%, 17%] | 0.43 | [0.15, 0.84] | 237/237 | Full | 26% (23/89) | 2% (2/122) | tifxyz-doctor@5ca0444 |
 | tifxyz-doctor (coherent-normal-step) | default | 11% (24/213) | [8%, 16%] | 0.43 | [0.14, 0.83] | 237/237 | Full | 25% (22/89) | 2% (2/122) | tifxyz-doctor@5ca0444 |
 | windcheck [author-intended: patch mode, no cell floor] | author-intended | 0% (1/213) | [0%, 3%] | 0.00 | [0.00, 0.00] | 237/237 | Full | 1% (1/89) | 0% (0/122) | windcheck@2b0fb2f |
@@ -35,7 +36,6 @@ Generated 2026-09-27T20:01:11Z with switchbench_kit 1.0.0. Corpus sha256 `e244a9
 | windaudit [author-intended: attachment 0.45 D] | author-intended | 0% (0/213) | [0%, 2%] | 0.04 | [0.00, 0.10] | 48/237 | Limited scope | 0% (0/89) | 0% (0/122) | windaudit@aba5633 |
 
 Coverage matters: a detector with few patches with a verdict is limited in scope here, not wrong -- it's flagged **Limited scope** (fewer than half the patches got a verdict) and sorted after full-coverage detectors at the same recall, so a 0% false-alarm rate on a sliver of the corpus doesn't rank above a detector that covered it all. Every row is reproducible with `python -m tools.switchbench_kit score` on the same inputs.
-
 
 tifxyz-doctor (coherent-normal-step) caught 25% (22/89) of abrupt switches but only 2% (2/122) of gradual ones.
 

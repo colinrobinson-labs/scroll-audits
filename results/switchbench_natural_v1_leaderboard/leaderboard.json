@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_utc": "2026-09-27T20:01:11Z",
+  "generated_utc": "2026-12-22T13:43:13Z",
   "corpus": {
    "path": "data/switchbench_v1/switchbench_v1_events.json",
    "sha256": "e244a9074017924ff8ceb5a156bad9044f0e902de4f0352570da46caf8036b5a",
@@ -30,6 +30,79 @@
  },
  "rows": [
   {
+   "name": "OneSheet [tuned: cutoff 19 chosen after aggregate scores]",
+   "tool": "onesheet@v0.11.0",
+   "mode": "tuned",
+   "notes": "submitted 2026-12-21 by lazyyboyyy; author-declared post-hoc threshold (v0 clean runs); rescored independently 2026-12-22",
+   "recall": {
+    "hits": 76,
+    "events": 213,
+    "recall": 0.3568075117370892,
+    "wilson95": [
+     0.29553143652344943,
+     0.4231570452283691
+    ],
+    "bootstrap95": [
+     0.28887596899224804,
+     0.4246660958904109
+    ],
+    "bootstrap_patches": 175
+   },
+   "false_alarms": {
+    "count": 58,
+    "negative_mm": 16414.00981220263,
+    "per_100mm": 0.3533566792246048,
+    "bootstrap95": [
+     0.14529583512524302,
+     0.6444046677435955
+    ],
+    "bootstrap_patches": 237
+   },
+   "coverage": {
+    "patches": [
+     237,
+     237
+    ],
+    "events": [
+     213,
+     213
+    ],
+    "negative_mm": [
+     16414.009812202657,
+     16414.00981220263
+    ],
+    "recall_where_verdict": {
+     "hits": 76,
+     "events": 213,
+     "recall": 0.3568075117370892
+    },
+    "limited_scope": false
+   },
+   "strata": {
+    "abrupt": {
+     "hits": 59,
+     "events": 89,
+     "recall": 0.6629213483146067,
+     "wilson95": [
+      0.6629213483146067,
+      0.5597888036006071,
+      0.7525716479516251
+     ]
+    },
+    "gradual": {
+     "hits": 17,
+     "events": 122,
+     "recall": 0.13934426229508196,
+     "wilson95": [
+      0.13934426229508196,
+      0.08885464521670264,
+      0.211852762145864
+     ]
+    }
+   },
+   "alarms_sha256": "38cbf7ae1cb7152fec5d315d36eafb97c239864c947ad7282742b277747b2160"
+  },
+  {
    "name": "tifxyz-doctor (any cue)",
    "tool": "tifxyz-doctor@5ca0444",
    "mode": "default",
@@ -54,7 +127,7 @@
     "per_100mm": 0.43255731422322313,
     "bootstrap95": [
      0.14619681929561607,
-     0.8358537832284604
+     0.8358537832284605
     ],
     "bootstrap_patches": 237
    },
@@ -68,7 +141,7 @@
      213
     ],
     "negative_mm": [
-     16414.00981220265,
+     16414.009812202657,
      16414.00981220263
     ],
     "recall_where_verdict": {
@@ -127,7 +200,7 @@
     "per_100mm": 0.42646495768486786,
     "bootstrap95": [
      0.1448535786954164,
-     0.8259099513037343
+     0.825909951303734
     ],
     "bootstrap_patches": 237
    },
@@ -141,7 +214,7 @@
      213
     ],
     "negative_mm": [
-     16414.00981220265,
+     16414.009812202657,
      16414.00981220263
     ],
     "recall_where_verdict": {
@@ -214,7 +287,7 @@
      213
     ],
     "negative_mm": [
-     16414.00981220265,
+     16414.009812202657,
      16414.00981220263
     ],
     "recall_where_verdict": {
@@ -287,7 +360,7 @@
      213
     ],
     "negative_mm": [
-     15991.717345838562,
+     15991.717345838566,
      16414.00981220263
     ],
     "recall_where_verdict": {
@@ -360,7 +433,7 @@
      213
     ],
     "negative_mm": [
-     7761.929153062777,
+     7761.929153062776,
      16414.00981220263
     ],
     "recall_where_verdict": {
@@ -506,7 +579,7 @@
      213
     ],
     "negative_mm": [
-     2314.9509838058434,
+     2314.950983805843,
      16414.00981220263
     ],
     "recall_where_verdict": {
@@ -579,7 +652,7 @@
      213
     ],
     "negative_mm": [
-     6887.2705870377295,
+     6887.27058703773,
      16414.00981220263
     ],
     "recall_where_verdict": {
