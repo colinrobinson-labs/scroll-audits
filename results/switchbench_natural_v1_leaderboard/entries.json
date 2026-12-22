@@ -62,6 +62,27 @@
    "tool": "onesheet@v0.11.0",
    "mode": "tuned",
    "notes": "submitted 2026-12-21 by lazyyboyyy; author-declared post-hoc threshold (v0 clean runs); rescored independently 2026-12-22"
+  },
+  {
+   "name": "sheet-guard, CT + geometry [tuned: thresholds set on v0 patches]",
+   "alarms": "results/switchbench_natural_v1_leaderboard/alarms/sheet-guard_ct-geometry__tuned.json",
+   "tool": "sheet-guard@9990d5c",
+   "mode": "tuned",
+   "notes": "author default CT mode; submitted 2026-12-22 by archie; author-declared freeze on v0 (part of the scored corpus); rescored independently 2026-12-22"
+  },
+  {
+   "name": "sheet-guard, CT only [tuned: thresholds set on v0 patches]",
+   "alarms": "results/switchbench_natural_v1_leaderboard/alarms/sheet-guard_ct-only__tuned.json",
+   "tool": "sheet-guard@9990d5c",
+   "mode": "tuned",
+   "notes": "--pure-ct-only; submitted 2026-12-22 by archie; author-declared freeze on v0 (part of the scored corpus); rescored independently 2026-12-22"
+  },
+  {
+   "name": "sheet-guard, geometry only [tuned: thresholds set on v0 patches]",
+   "alarms": "results/switchbench_natural_v1_leaderboard/alarms/sheet-guard_geometry-only__tuned.json",
+   "tool": "sheet-guard@9990d5c",
+   "mode": "tuned",
+   "notes": "no CT; alarms also regenerated from the released code, identical; submitted 2026-12-22 by archie; author-declared freeze on v0 (part of the scored corpus); rescored independently 2026-12-22"
   }
  ]
 }

@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated_utc": "2026-12-22T13:43:13Z",
+  "generated_utc": "2026-12-22T14:37:57Z",
   "corpus": {
-   "path": "data/switchbench_v1/switchbench_v1_events.json",
+   "path": "results/switchbench_natural_v1_events.json",
    "sha256": "e244a9074017924ff8ceb5a156bad9044f0e902de4f0352570da46caf8036b5a",
    "scroll": "PHercParis4",
    "frame": "level-2 voxels (x, y, z) of volume 20260411134726 (9.6 um/vx)",
@@ -101,6 +101,225 @@
     }
    },
    "alarms_sha256": "38cbf7ae1cb7152fec5d315d36eafb97c239864c947ad7282742b277747b2160"
+  },
+  {
+   "name": "sheet-guard, CT + geometry [tuned: thresholds set on v0 patches]",
+   "tool": "sheet-guard@9990d5c",
+   "mode": "tuned",
+   "notes": "author default CT mode; submitted 2026-12-22 by archie; author-declared freeze on v0 (part of the scored corpus); rescored independently 2026-12-22",
+   "recall": {
+    "hits": 65,
+    "events": 213,
+    "recall": 0.3051643192488263,
+    "wilson95": [
+     0.24722949085950152,
+     0.37000237775362865
+    ],
+    "bootstrap95": [
+     0.24255641261800598,
+     0.37383282815525803
+    ],
+    "bootstrap_patches": 175
+   },
+   "false_alarms": {
+    "count": 63,
+    "negative_mm": 16414.00981220263,
+    "per_100mm": 0.3838184619163811,
+    "bootstrap95": [
+     0.19713306537233666,
+     0.6066223191449451
+    ],
+    "bootstrap_patches": 237
+   },
+   "coverage": {
+    "patches": [
+     237,
+     237
+    ],
+    "events": [
+     213,
+     213
+    ],
+    "negative_mm": [
+     16414.009812202657,
+     16414.00981220263
+    ],
+    "recall_where_verdict": {
+     "hits": 65,
+     "events": 213,
+     "recall": 0.3051643192488263
+    },
+    "limited_scope": false
+   },
+   "strata": {
+    "abrupt": {
+     "hits": 43,
+     "events": 89,
+     "recall": 0.48314606741573035,
+     "wilson95": [
+      0.48314606741573035,
+      0.38219270234386304,
+      0.5854941474955613
+     ]
+    },
+    "gradual": {
+     "hits": 22,
+     "events": 122,
+     "recall": 0.18032786885245902,
+     "wilson95": [
+      0.18032786885245902,
+      0.1222092022264004,
+      0.2579632724813291
+     ]
+    }
+   },
+   "alarms_sha256": "36220560e095025d26ea4d846ede5e846939a1a1ce2599f6df5f300955ca21d4"
+  },
+  {
+   "name": "sheet-guard, CT only [tuned: thresholds set on v0 patches]",
+   "tool": "sheet-guard@9990d5c",
+   "mode": "tuned",
+   "notes": "--pure-ct-only; submitted 2026-12-22 by archie; author-declared freeze on v0 (part of the scored corpus); rescored independently 2026-12-22",
+   "recall": {
+    "hits": 59,
+    "events": 213,
+    "recall": 0.27699530516431925,
+    "wilson95": [
+     0.22125109949423383,
+     0.3406407983159754
+    ],
+    "bootstrap95": [
+     0.21494529291087303,
+     0.3424689244038559
+    ],
+    "bootstrap_patches": 175
+   },
+   "false_alarms": {
+    "count": 49,
+    "negative_mm": 16414.00981220263,
+    "per_100mm": 0.2985254703794075,
+    "bootstrap95": [
+     0.13823475752200887,
+     0.482731383436002
+    ],
+    "bootstrap_patches": 237
+   },
+   "coverage": {
+    "patches": [
+     237,
+     237
+    ],
+    "events": [
+     213,
+     213
+    ],
+    "negative_mm": [
+     16414.009812202657,
+     16414.00981220263
+    ],
+    "recall_where_verdict": {
+     "hits": 59,
+     "events": 213,
+     "recall": 0.27699530516431925
+    },
+    "limited_scope": false
+   },
+   "strata": {
+    "abrupt": {
+     "hits": 40,
+     "events": 89,
+     "recall": 0.449438202247191,
+     "wilson95": [
+      0.449438202247191,
+      0.35032388104201406,
+      0.5527366684762587
+     ]
+    },
+    "gradual": {
+     "hits": 19,
+     "events": 122,
+     "recall": 0.1557377049180328,
+     "wilson95": [
+      0.1557377049180328,
+      0.10202734884743364,
+      0.2304660854531982
+     ]
+    }
+   },
+   "alarms_sha256": "d61848e8eb9eb69bf008ce6ae0963e3c52e48f0002c24559713ae9f1768efc54"
+  },
+  {
+   "name": "sheet-guard, geometry only [tuned: thresholds set on v0 patches]",
+   "tool": "sheet-guard@9990d5c",
+   "mode": "tuned",
+   "notes": "no CT; alarms also regenerated from the released code, identical; submitted 2026-12-22 by archie; author-declared freeze on v0 (part of the scored corpus); rescored independently 2026-12-22",
+   "recall": {
+    "hits": 47,
+    "events": 213,
+    "recall": 0.22065727699530516,
+    "wilson95": [
+     0.17018950435879474,
+     0.2810224518455724
+    ],
+    "bootstrap95": [
+     0.16354915528396835,
+     0.2757131731197151
+    ],
+    "bootstrap_patches": 175
+   },
+   "false_alarms": {
+    "count": 80,
+    "negative_mm": 16414.00981220263,
+    "per_100mm": 0.48738852306842045,
+    "bootstrap95": [
+     0.23419854643835833,
+     0.8257558303677986
+    ],
+    "bootstrap_patches": 237
+   },
+   "coverage": {
+    "patches": [
+     237,
+     237
+    ],
+    "events": [
+     213,
+     213
+    ],
+    "negative_mm": [
+     16414.009812202657,
+     16414.00981220263
+    ],
+    "recall_where_verdict": {
+     "hits": 47,
+     "events": 213,
+     "recall": 0.22065727699530516
+    },
+    "limited_scope": false
+   },
+   "strata": {
+    "abrupt": {
+     "hits": 36,
+     "events": 89,
+     "recall": 0.4044943820224719,
+     "wilson95": [
+      0.4044943820224719,
+      0.3085343968169969,
+      0.5083577522730738
+     ]
+    },
+    "gradual": {
+     "hits": 11,
+     "events": 122,
+     "recall": 0.09016393442622951,
+     "wilson95": [
+      0.09016393442622951,
+      0.05109254384260639,
+      0.15425678270576482
+     ]
+    }
+   },
+   "alarms_sha256": "47349fa2aa561b230f9f5879b344ad9ea5530c65d5a53b355dc075c42b569105"
   },
   {
    "name": "tifxyz-doctor (any cue)",

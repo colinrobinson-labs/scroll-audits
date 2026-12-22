@@ -21,11 +21,14 @@ In plain English: the organisers have said slips between layers are one of the m
 
 # SwitchBench-natural leaderboard (PHercParis4)
 
-Generated 2026-12-22T13:43:13Z with switchbench_kit 1.0.0. Corpus sha256 `e244a9074017924f...`; matching 1.0 mm; per-patch cap 3; false alarms deduplicated at 0.5 mm.
+Generated 2026-12-22T14:37:57Z with switchbench_kit 1.0.0. Corpus sha256 `e244a9074017924f...`; matching 1.0 mm; per-patch cap 3; false alarms deduplicated at 0.5 mm.
 
 | Detector | Mode | Recall | 95% CI (Wilson) | False alarms / 100 mm | FA 95% CI (bootstrap) | Patches with a verdict | Scope | Recall: abrupt | Recall: gradual | Tool @ commit |
 |---|---|---|---|---|---|---|---|---|---|---|
 | OneSheet [tuned: cutoff 19 chosen after aggregate scores] | tuned | 36% (76/213) | [30%, 42%] | 0.35 | [0.15, 0.64] | 237/237 | Full | 66% (59/89) | 14% (17/122) | onesheet@v0.11.0 |
+| sheet-guard, CT + geometry [tuned: thresholds set on v0 patches] | tuned | 31% (65/213) | [25%, 37%] | 0.38 | [0.20, 0.61] | 237/237 | Full | 48% (43/89) | 18% (22/122) | sheet-guard@9990d5c |
+| sheet-guard, CT only [tuned: thresholds set on v0 patches] | tuned | 28% (59/213) | [22%, 34%] | 0.30 | [0.14, 0.48] | 237/237 | Full | 45% (40/89) | 16% (19/122) | sheet-guard@9990d5c |
+| sheet-guard, geometry only [tuned: thresholds set on v0 patches] | tuned | 22% (47/213) | [17%, 28%] | 0.49 | [0.23, 0.83] | 237/237 | Full | 40% (36/89) | 9% (11/122) | sheet-guard@9990d5c |
 | tifxyz-doctor (any cue) | default | 12% (25/213) | [8%, 17%] | 0.43 | [0.15, 0.84] | 237/237 | Full | 26% (23/89) | 2% (2/122) | tifxyz-doctor@5ca0444 |
 | tifxyz-doctor (coherent-normal-step) | default | 11% (24/213) | [8%, 16%] | 0.43 | [0.14, 0.83] | 237/237 | Full | 25% (22/89) | 2% (2/122) | tifxyz-doctor@5ca0444 |
 | windcheck [author-intended: patch mode, no cell floor] | author-intended | 0% (1/213) | [0%, 3%] | 0.00 | [0.00, 0.00] | 237/237 | Full | 1% (1/89) | 0% (0/122) | windcheck@2b0fb2f |
